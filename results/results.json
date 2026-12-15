@@ -1,0 +1,209 @@
+{
+  "dataset": {
+    "runs": 34,
+    "readings": 37401,
+    "commit": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2"
+  },
+  "detectors": {
+    "Always alarm": {
+      "f1": 0.6984,
+      "false_alarm_rate": 1.0,
+      "missed_alarm_rate": 0.0,
+      "mcc": 0.0,
+      "f1_lo": 0.6846,
+      "f1_hi": 0.7108,
+      "mcc_lo": 0.0,
+      "mcc_hi": 0.0,
+      "median_delay_s": 0.0,
+      "faults_detected": 33.0,
+      "faults_scored": 33.0,
+      "chosen": {}
+    },
+    "Shewhart": {
+      "f1": 0.7535,
+      "false_alarm_rate": 0.4044,
+      "missed_alarm_rate": 0.1843,
+      "mcc": 0.4236,
+      "f1_lo": 0.7121,
+      "f1_hi": 0.7926,
+      "mcc_lo": 0.3262,
+      "mcc_hi": 0.5195,
+      "median_delay_s": 4.0,
+      "faults_detected": 32.0,
+      "faults_scored": 33.0,
+      "chosen": {
+        "other": {
+          "smoothing": 1.0,
+          "limit": 1.0
+        },
+        "valve1": {
+          "smoothing": 1.0,
+          "limit": 0.8
+        },
+        "valve2": {
+          "smoothing": 1.0,
+          "limit": 1.0
+        }
+      }
+    },
+    "EWMA": {
+      "f1": 0.7597,
+      "false_alarm_rate": 0.4243,
+      "missed_alarm_rate": 0.1631,
+      "mcc": 0.4302,
+      "f1_lo": 0.7174,
+      "f1_hi": 0.7952,
+      "mcc_lo": 0.3321,
+      "mcc_hi": 0.5187,
+      "median_delay_s": 21.0,
+      "faults_detected": 32.0,
+      "faults_scored": 33.0,
+      "chosen": {
+        "other": {
+          "smoothing": 0.02,
+          "limit": 2.5
+        },
+        "valve1": {
+          "smoothing": 0.3,
+          "limit": 1.15
+        },
+        "valve2": {
+          "smoothing": 0.05,
+          "limit": 1.5
+        }
+      }
+    },
+    "Hotelling T2": {
+      "f1": 0.5315,
+      "false_alarm_rate": 0.2078,
+      "missed_alarm_rate": 0.5731,
+      "mcc": 0.2332,
+      "f1_lo": 0.391,
+      "f1_hi": 0.64,
+      "mcc_lo": 0.1441,
+      "mcc_hi": 0.3262,
+      "median_delay_s": 37.0,
+      "faults_detected": 18.0,
+      "faults_scored": 33.0,
+      "chosen": {
+        "other": {
+          "smoothing": 1.0,
+          "limit": 1.0
+        },
+        "valve1": {
+          "smoothing": 1.0,
+          "limit": 5.0
+        },
+        "valve2": {
+          "smoothing": 1.0,
+          "limit": 1.0
+        }
+      }
+    },
+    "Multivariate EWMA": {
+      "f1": 0.8246,
+      "false_alarm_rate": 0.2313,
+      "missed_alarm_rate": 0.1582,
+      "mcc": 0.6131,
+      "f1_lo": 0.7868,
+      "f1_hi": 0.8578,
+      "mcc_lo": 0.5289,
+      "mcc_hi": 0.6895,
+      "median_delay_s": 33.0,
+      "faults_detected": 32.0,
+      "faults_scored": 33.0,
+      "chosen": {
+        "other": {
+          "smoothing": 0.05,
+          "limit": 3.5
+        },
+        "valve1": {
+          "smoothing": 0.05,
+          "limit": 3.0
+        },
+        "valve2": {
+          "smoothing": 0.1,
+          "limit": 2.5
+        }
+      }
+    }
+  },
+  "lateness": [
+    {
+      "wait_s": 0,
+      "lost_share": 0.5193,
+      "f1": 0.0238,
+      "false_alarm_rate": 0.0218,
+      "missed_alarm_rate": 0.9877,
+      "mcc": -0.0372
+    },
+    {
+      "wait_s": 2,
+      "lost_share": 0.3031,
+      "f1": 0.6246,
+      "false_alarm_rate": 0.082,
+      "missed_alarm_rate": 0.5137,
+      "mcc": 0.4404
+    },
+    {
+      "wait_s": 5,
+      "lost_share": 0.1749,
+      "f1": 0.7535,
+      "false_alarm_rate": 0.1435,
+      "missed_alarm_rate": 0.3206,
+      "mcc": 0.5396
+    },
+    {
+      "wait_s": 10,
+      "lost_share": 0.0659,
+      "f1": 0.8105,
+      "false_alarm_rate": 0.2001,
+      "missed_alarm_rate": 0.2009,
+      "mcc": 0.5979
+    },
+    {
+      "wait_s": 15,
+      "lost_share": 0.024,
+      "f1": 0.8227,
+      "false_alarm_rate": 0.2293,
+      "missed_alarm_rate": 0.1628,
+      "mcc": 0.6101
+    },
+    {
+      "wait_s": 20,
+      "lost_share": 0.0088,
+      "f1": 0.8274,
+      "false_alarm_rate": 0.2426,
+      "missed_alarm_rate": 0.1466,
+      "mcc": 0.6153
+    },
+    {
+      "wait_s": 30,
+      "lost_share": 0.0011,
+      "f1": 0.8326,
+      "false_alarm_rate": 0.2422,
+      "missed_alarm_rate": 0.1376,
+      "mcc": 0.6256
+    },
+    {
+      "wait_s": 45,
+      "lost_share": 0.0,
+      "f1": 0.8336,
+      "false_alarm_rate": 0.2404,
+      "missed_alarm_rate": 0.137,
+      "mcc": 0.628
+    }
+  ],
+  "crash_test": {
+    "trials": 10,
+    "crashes_per_trial": 15,
+    "rows": 23265,
+    "trials_identical_to_clean_run": 10
+  },
+  "throughput": {
+    "messages": 39241,
+    "seconds": 1.21,
+    "messages_per_second": 32468,
+    "sqlite": "3.53.1"
+  }
+}
